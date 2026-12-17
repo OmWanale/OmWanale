@@ -14,7 +14,7 @@
 
 ---
 
-## 🌈 A little about me
+##  A little about me
 
 Hey! I'm **Om**, a Computer Engineering student who enjoys exploring how technology works and finding interesting ways to put it to use.
 
